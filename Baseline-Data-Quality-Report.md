@@ -1,0 +1,9 @@
+
+A common task when we receive a raw dataset is to get a quality baseline on it. Some of the things we may want to know are:
+* How big is the dataset? How may rows, how many columns
+* What are the data types for each of the columns as inferred by the tool with no supplementary information
+* Which columns have missing values? How many are missing
+
+This is the kind of task that can be automated. In this recipe, the prefect workflow tool is used, but it should be straight forward to map it to another tool, say kedro or argo or whatever tool you use in your environment. Note that the recipe has explicit connection steps for reading source files and writing the knowledge base. This is because the source and destination can be different buckets. The example uses the [IT service management dataset](https://archive.ics.uci.edu/dataset/498/incident+management+process+enriched+event+log). Please review the [kmds results](https://github.com/rajivsam/kmds_recipes/blob/main/recipes/data_quality/review_pipeline_results.ipynb) to see what the [basic pipeline](https://github.com/rajivsam/kmds_recipes/blob/main/recipes/data_quality/baseline_data_profile_pipeline.py) produces.
+
+In the course of analysis, analysts will develop data representations suitable for thier application needs. As and when this happens, tools like [pandera](https://pandera.readthedocs.io/en/stable/) or [great expectations](https://greatexpectations.io/) can be used to add the data quality checks relevant to the particular use case. See [this noteboook](https://github.com/rajivsam/itsm_retail_examples_r2ds/blob/main/notebooks/Retail/data_quality_assessment.ipynb) for an example.
