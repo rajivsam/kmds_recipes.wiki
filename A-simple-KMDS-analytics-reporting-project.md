@@ -2,7 +2,6 @@ The task details for this example are as follows:
 
 The SBA connects small businesses with lenders (for more details see https://www.sba.gov/). The SBA can gaurantee loans to help small businesses with cash flow for operations (7a loans). Every year they publish the performance of loans they gaurantee. This can be obtained from [the data.gov](https://data.sba.gov/dataset/7-a-504-foia) website. Suppose you want to understand what kind of businesses are cash strapped and how succesfull these businesses were in paying back loans in the last year. For example, you are a journalist, or an analyst for an investment firm and you are interested in understanding the situation of cash flow loans by industry and state.
 
-The SBA can guarantee loans to help small businesses with cash flow for operations (7a loans). Every year they publish the performance of loans they guarantee. This can be obtained from [the data.gov](https://data.sba.gov/dataset/7-a-504-foia) website. Suppose you want to understand what kind of businesses are cash-strapped and how successful these businesses were in paying back loans in the last year. For example, you are a journalist or an analyst for an investment firm and you are interested in understanding the situation of cash flow loans by industry and state.
 
 This can be generated from the published data by:
 * Grouping the loan payback data by the business type and then counting the loans that are paid in full, charged off, or are exempt from such analysis by regulation.
