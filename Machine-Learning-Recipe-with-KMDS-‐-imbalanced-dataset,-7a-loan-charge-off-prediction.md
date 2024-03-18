@@ -1,0 +1,1 @@
+Please see [this page](https://github.com/rajivsam/kmds_recipes/blob/main/recipes/machine_learning/imbalanced_cost_based_learning/7a_chargeoff_modelling.rst) for details of analysis and observation capture with KMDS.
